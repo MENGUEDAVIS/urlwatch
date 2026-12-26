@@ -1,0 +1,4 @@
+name: urlwatch project page via Context.dev
+command: python3 context_watch.py
+filter:
+  - grepi: '^Last updated: [0-9]{2}:[0-9]{2}$'
